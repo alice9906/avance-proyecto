@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Resultados Evoluciona Marketing</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <h1>Análisis de Clientes - Evoluciona Marketing</h1>
+
+    <section>
+        <h2>Métricas Clave</h2>
+        <table>
+            <tr>
+                <th>Métrica</th>
+                <th>Valor</th>
+            </tr>
+            <tr>
+                <td>Total de clientes</td>
+                <td id="totalClientes"></td>
+            </tr>
+            <tr>
+                <td>Tasa de conversión</td>
+                <td id="conversion"></td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>Resultados de Conversión</h2>
+        <canvas id="conversionChart"></canvas>
+    </section>
+
+    <section>
+        <h2>Clientes por Estado Civil</h2>
+        <canvas id="maritalChart"></canvas>
+    </section>
+
+    <section>
+        <h2>Duración de llamadas</h2>
+        <canvas id="durationChart"></canvas>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
